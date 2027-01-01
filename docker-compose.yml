@@ -1,0 +1,7 @@
+services:
+  profile-website:
+    build: .
+    container_name: tharik-profile-website
+    ports:
+      - "8080:80"
+    restart: unless-stopped
